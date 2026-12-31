@@ -1,0 +1,18 @@
+# macOS Systemdateien
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Temporäre Tableau- und Office-Dateien
+.~*
+*.twbr
+~$*
+
+# Modulinterne & persönliche Unterlagen (nicht für das öffentliche Portfolio)
+*Eigenst*
+DataCamp_Tableau Fundamentals.pdf
+Zusammenfassung_Screencast_CRISP-DM*.docx
+
+# Optionales lokales Prototyping-Artefakt (Zeile entfernen, falls ebenfalls veröffentlicht werden soll)
+Mockup-Dashboard.html
